@@ -20,7 +20,7 @@ Os textos e as legendas estão em português nos três. O dublado já inclui a t
 
 [Ver todas as versões](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR/releases)
 
-> **O jogo não vem junto.** Você precisa da sua própria cópia: versão americana (USA) ou UNDUB. Guarde o seu original.
+> **O jogo não vem junto.** Você precisa da sua própria cópia: jogo de **PSP**, versão **americana (USA)**, `UCUS-98700`, ou **UNDUB**. [Veja como saber qual é a sua](#como-instalar). Guarde o seu original.
 
 | ![](imagens/tela1.png) | ![](imagens/tela2.png) | ![](imagens/tela3.png) |
 |---|---|---|
@@ -44,6 +44,8 @@ No dublado, as falas fora dos vídeos (durante as fases e nas cenas com os bonec
 |---|---|---|
 | **Americana (USA)**, vozes em inglês | Dublado **ou** Traduzido (USA) | 1.247.412.224 bytes |
 | **UNDUB**, vozes em japonês | Traduzido (UNDUB) | 1.247.401.984 bytes |
+
+A europeia e a japonesa não servem. A UNDUB é a americana com as vozes trocadas, então o número de série é o mesmo nas duas; quem diz qual é a sua é o código do passo 2.
 
 O patch da americana não funciona na UNDUB, e o da UNDUB não funciona na americana.
 
