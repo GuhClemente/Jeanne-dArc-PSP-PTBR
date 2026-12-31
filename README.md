@@ -38,16 +38,67 @@ No dublado, as falas fora dos vídeos (durante as fases e nas cenas com os bonec
 
 ## Como instalar
 
+### 1. Descubra qual é a sua ISO
+
+| Sua ISO | Patches que servem | Tamanho exato |
+|---|---|---|
+| **Americana (USA)**, vozes em inglês | Dublado **ou** Traduzido (USA) | 1.247.412.224 bytes |
+| **UNDUB**, vozes em japonês | Traduzido (UNDUB) | 1.247.401.984 bytes |
+
+O patch da americana não funciona na UNDUB, e o da UNDUB não funciona na americana.
+
+### 2. Confira se é a cópia certa
+
+Cada arquivo tem um código próprio, como uma impressão digital. Se o código da sua ISO for igual ao da tabela, o patch vai funcionar.
+
+| Sua ISO, antes do patch | MD5 | SHA-1 |
+|---|---|---|
+| Americana (USA) | `306f1eb4c983a555f3b548ad7c09386e` | `87b0e5fdbadaa0741adf5a5007d25d51639e6f9e` |
+| UNDUB | `414b01ab1efd43c43399b3ce00b102e1` | `595179982015c5cd0a6b0c386bb51ef48724a5d9` |
+
+Para ver o código no Windows:
+
+1. Clique na ISO com o botão direito, segurando **Shift**, e escolha **Copiar como caminho**.
+2. Abra o **PowerShell** pelo menu Iniciar.
+3. Digite o comando abaixo, trocando o texto entre aspas pelo caminho que você copiou, e aperte Enter:
+
+```powershell
+Get-FileHash -Algorithm MD5 -LiteralPath "C:\Jogos\Jeanne.iso"
+```
+
+Espere alguns segundos e compare com a tabela. Letras maiúsculas ou minúsculas não fazem diferença. Para ver o SHA-1, troque `MD5` por `SHA1`. Basta conferir um dos dois.
+
+### 3. Aplique o patch
+
 1. Extraia o zip e faça uma cópia da sua ISO.
 2. Abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
 3. Em **Original file**, escolha a cópia. Em **XDelta patch**, escolha o patch certo.
 4. Clique em **Apply patch**.
 
-| Patch | MD5 da sua ISO | MD5 depois de aplicar |
+### 4. Confira o resultado (opcional)
+
+| Patch aplicado | MD5 da ISO pronta | SHA-1 da ISO pronta |
 |---|---|---|
-| `Jeanne d'Arc PT-BR Dublado (USA).xdelta` | `306f1eb4c983a555f3b548ad7c09386e` | `6b13e004234fb5e524b07ddb88866041` |
-| `Jeanne d'Arc PT-BR (USA).xdelta` | `306f1eb4c983a555f3b548ad7c09386e` | `745974c7ded594506c84dca46c793ae3` |
-| `Jeanne d'Arc PT-BR (UNDUB).xdelta` | `414b01ab1efd43c43399b3ce00b102e1` | `bda79160532f444cb5d46961d3ba3482` |
+| `Jeanne d'Arc PT-BR Dublado (USA).xdelta` | `6b13e004234fb5e524b07ddb88866041` | `932775e3bdfab7cc959dd2f0f4a12d706abbf19c` |
+| `Jeanne d'Arc PT-BR (USA).xdelta` | `745974c7ded594506c84dca46c793ae3` | `69361445e9dcd5c3eaaffd231e9e39e9e5caab80` |
+| `Jeanne d'Arc PT-BR (UNDUB).xdelta` | `bda79160532f444cb5d46961d3ba3482` | `a3009c2eadaabf05815cbc8deffecc40e9d2dcb4` |
+
+### 5. Jogue
+
+- **No PPSSPP:** clique em **Carregar** e escolha a ISO pronta.
+- **No PSP com firmware desbloqueado:** copie a ISO pronta para a pasta `ISO` do cartão de memória. Ainda não testamos no aparelho de verdade.
+
+## Deu errado?
+
+| O que aconteceu | O que fazer |
+|---|---|
+| O código da sua ISO não bate | É outra versão do jogo, outra UNDUB ou uma cópia já modificada. Use uma cópia com o código da tabela. |
+| Seu jogo está em `.chd` ou `.cso` | O patch só funciona em `.iso`. Converta de volta para ISO e confira o código. |
+| Seu jogo está em `.zip`, `.rar` ou `.7z` | Extraia primeiro. O patch é aplicado na ISO que está dentro. |
+| O Delta Patcher deu erro | Quase sempre é a ISO errada ou o patch da outra versão. Volte ao passo 1. |
+| A ISO já tem uma tradução | Comece de novo, a partir da ISO original. |
+
+## Já usa a tradução?
 
 **Já usa a tradução e quer a dublada?** Comece de novo, a partir da ISO original. Não aplique um patch por cima do outro.
 
