@@ -79,6 +79,7 @@ Todas as traduções estão na [central de jogos em português](https://github.c
 - Tradução: [@GuhClemente](https://youtube.com/@GuhClemente)
 - As vozes em português foram feitas com inteligência artificial.
 - Obrigado a quem jogou, avisou das falhas e mandou sugestões: **@KauanPaulo-bf1nu**, **@SpaceZoomm**, **@jfcaroca1**, **@brunoschillinger2631**, **@PeterP3rfeito**, **@educhf** e **@rafaelssilva5853**.
+- Agradecimento especial a [**@ChibiQuest**](https://www.youtube.com/@ChibiQuest), que ajuda na divulgação.
 - **Esquecemos de alguém?** Se você ajudou e seu nome não está aqui, fale com a gente no [Discord](https://discord.gg/rUDHaXDTPD) ou [por aqui](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR/issues), que colocamos o seu crédito.
 - Projeto de fã, grátis e sem fins comerciais. *Jeanne d'Arc*, suas imagens, músicas e marcas pertencem aos seus respectivos donos, que não têm ligação com este trabalho.
 
