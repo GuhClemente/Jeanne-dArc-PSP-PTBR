@@ -13,8 +13,8 @@ São três patches. **Escolha um só.**
 | Patch | Vozes | Sua cópia | Download | Tamanho |
 |---|---|---|---|---|
 | **Dublado** | Português nos vídeos, inglês no resto | Americana (USA) | [Jeanne_dArc_PTBR_Dublado.zip](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR/releases/latest/download/Jeanne_dArc_PTBR_Dublado.zip) | 321 MB |
-| **Traduzido (USA)** | Inglês | Americana (USA) | [Jeanne_dArc_PTBR.zip](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR/releases/latest/download/Jeanne_dArc_PTBR.zip) | 531 MB |
-| **Traduzido (UNDUB)** | Japonês | UNDUB | no mesmo zip de cima | |
+| **Traduzido (USA)** | Inglês | Americana (USA) | [Jeanne_dArc_PTBR_USA.zip](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR/releases/latest/download/Jeanne_dArc_PTBR_USA.zip) | 254 MB |
+| **Traduzido (UNDUB)** | Japonês | UNDUB | [Jeanne_dArc_PTBR_UNDUB.zip](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR/releases/latest/download/Jeanne_dArc_PTBR_UNDUB.zip) | 276 MB |
 
 Os textos e as legendas estão em português nos três. O dublado já inclui a tradução.
 
@@ -79,6 +79,7 @@ Todas as traduções estão na [central de jogos em português](https://github.c
 - Tradução: [@GuhClemente](https://youtube.com/@GuhClemente)
 - As vozes em português foram feitas com inteligência artificial.
 - Obrigado a quem jogou, avisou das falhas e mandou sugestões: **@KauanPaulo-bf1nu**, **@SpaceZoomm**, **@jfcaroca1**, **@brunoschillinger2631**, **@PeterP3rfeito**, **@educhf** e **@rafaelssilva5853**.
+- **Esquecemos de alguém?** Se você ajudou e seu nome não está aqui, fale com a gente no [Discord](https://discord.gg/rUDHaXDTPD) ou [por aqui](https://github.com/GuhClemente/Jeanne-dArc-PSP-PTBR/issues), que colocamos o seu crédito.
 - Projeto de fã, grátis e sem fins comerciais. *Jeanne d'Arc*, suas imagens, músicas e marcas pertencem aos seus respectivos donos, que não têm ligação com este trabalho.
 
 Do mesmo autor: [Karamelo Emulador](https://karamelo-emu.com), grátis.
